@@ -13,5 +13,4 @@ Key questions:
 Currently, I am at v1 (this is all in RStudio and is using CDC data - which is less than desirable).
 
 V2 will be out shortly.
-![decision_point](https://github.com/KarMarsten/autism_project/assets/161634208/9ec31078-c2db-414a-bea8-589b9b2b99aa)
 
